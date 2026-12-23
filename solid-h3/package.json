@@ -1,0 +1,35 @@
+{
+  "type": "module",
+  "kosmo": {
+    "devHost": "127.0.0.1:4556",
+    "previewHost": "127.0.0.1:4558",
+    "distDir": "dist"
+  },
+  "scripts": {
+    "dev": "kosmo serve",
+    "preview": "kosmo preview",
+    "build": "kosmo build",
+    "typecheck": "kosmo typecheck",
+    "folder": "kosmo folder",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "kosmojs": "^0.9.3",
+    "solid-js": "^2.0.6",
+    "@solidjs/web": "^2.0.6",
+    "@solidjs/router": "^2.0.1",
+    "h3": "2.1.2"
+  },
+  "devDependencies": {
+    "@kosmojs/cli": "^0.9.3",
+    "@kosmojs/dev": "^0.9.3",
+    "@kosmojs/vitest": "^0.9.3",
+    "@types/node": "^26.6.12",
+    "@types/deno": "^2.7.1",
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "cheerio": "^1.2.0"
+  }
+}

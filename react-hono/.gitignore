@@ -1,0 +1,12 @@
+# build output dir; if you edit distDir in package.json, make sure to update here too
+/dist/
+
+/var/
+
+# local sqlite data and local env overrides
+/data/
+*.db
+*.local
+
+# node_modules dir at any level
+node_modules/

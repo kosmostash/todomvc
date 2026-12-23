@@ -1,0 +1,10 @@
+{
+  "extends": "./var/lib/tsconfig.json",
+  "exclude": [
+    "./dist/",
+    "./src/",
+    "./var/lib/*/*",
+    "./var/vite/",
+    "./public/"
+  ]
+}

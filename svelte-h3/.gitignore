@@ -1,0 +1,11 @@
+# build output dir; if you edit distDir in package.json, make sure to update here too
+/dist/
+
+/var/
+
+# local sqlite databases
+/data/
+*.db
+
+# node_modules dir at any level
+node_modules/
